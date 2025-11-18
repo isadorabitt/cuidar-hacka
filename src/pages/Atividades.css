@@ -1,0 +1,296 @@
+.atividades-page {
+  padding: var(--spacing-md) 0;
+}
+
+.filters-card {
+  margin-bottom: var(--spacing-lg);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.filter-group label {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  color: var(--verde-cerrado);
+  white-space: nowrap;
+}
+
+.filter-group select {
+  padding: var(--spacing-sm);
+  border: 2px solid var(--cinza-claro);
+  border-radius: var(--border-radius);
+  font-size: var(--font-size-base);
+  min-height: 44px;
+  min-width: 150px;
+  background-color: var(--branco);
+  color: var(--preto);
+  transition: var(--transition);
+}
+
+.filter-group select:focus {
+  outline: none;
+  border-color: var(--verde-cerrado);
+  box-shadow: 0 0 0 3px rgba(74, 124, 89, 0.1);
+}
+
+.programa-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.programa-descricao {
+  font-size: var(--font-size-base);
+  line-height: 1.6;
+  color: var(--preto);
+}
+
+.programa-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--spacing-md);
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background-color: var(--bege-claro);
+  border-radius: var(--border-radius);
+  border-left: 4px solid var(--verde-cerrado);
+}
+
+.stat-item svg {
+  color: var(--verde-cerrado);
+  flex-shrink: 0;
+}
+
+.stat-item strong {
+  font-size: var(--font-size-2xl);
+  color: var(--verde-cerrado);
+  display: block;
+}
+
+.stat-item p {
+  font-size: var(--font-size-sm);
+  color: var(--cinza-medio);
+  margin: 0;
+}
+
+.atividades-disponiveis {
+  margin-top: var(--spacing-sm);
+}
+
+.atividades-disponiveis h3 {
+  font-size: var(--font-size-lg);
+  color: var(--verde-cerrado);
+  margin-bottom: var(--spacing-sm);
+}
+
+.atividades-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+}
+
+.tag {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  background-color: var(--verde-cerrado-claro);
+  color: var(--verde-cerrado-escuro);
+  border-radius: var(--border-radius);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.atividades-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.atividade-item {
+  display: flex;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background-color: var(--bege-claro);
+  border-radius: var(--border-radius);
+  border-left: 4px solid var(--verde-cerrado);
+  transition: var(--transition);
+}
+
+.atividade-item:hover {
+  transform: translateX(4px);
+  box-shadow: var(--shadow);
+}
+
+.atividade-icon-wrapper {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background-color: var(--branco);
+  border-radius: var(--border-radius);
+  border: 2px solid var(--verde-cerrado);
+}
+
+.atividade-icon.tipo-Física {
+  color: var(--amarelo-ipe);
+}
+
+.atividade-icon.tipo-Social {
+  color: var(--verde-cerrado);
+}
+
+.atividade-icon.tipo-Cultural {
+  color: var(--laranja-pequi);
+}
+
+.atividade-info {
+  flex: 1;
+}
+
+.atividade-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xs);
+  flex-wrap: wrap;
+}
+
+.atividade-header h3 {
+  font-size: var(--font-size-xl);
+  color: var(--verde-cerrado);
+  margin: 0;
+  flex: 1;
+}
+
+.atividade-badge {
+  padding: 4px var(--spacing-sm);
+  border-radius: var(--border-radius);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.badge-viva-mais {
+  background-color: var(--amarelo-ipe);
+  color: var(--preto);
+}
+
+.badge-envelhecer-saudável {
+  background-color: var(--verde-cerrado);
+  color: var(--branco);
+}
+
+.badge-unati {
+  background-color: var(--laranja-pequi);
+  color: var(--branco);
+}
+
+.atividade-descricao {
+  font-size: var(--font-size-base);
+  color: var(--cinza-medio);
+  margin: var(--spacing-xs) 0;
+  line-height: 1.6;
+}
+
+.atividade-details {
+  margin-top: var(--spacing-sm);
+}
+
+.atividade-details p {
+  font-size: var(--font-size-base);
+  color: var(--cinza-medio);
+  margin: 4px 0;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.centros-list,
+.unati-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.centro-item,
+.unati-item {
+  padding: var(--spacing-md);
+  background-color: var(--bege-claro);
+  border-radius: var(--border-radius);
+  border-left: 4px solid var(--verde-cerrado);
+}
+
+.centro-item h3,
+.unati-item h3 {
+  font-size: var(--font-size-xl);
+  color: var(--verde-cerrado);
+  margin-bottom: var(--spacing-xs);
+}
+
+.centro-item p,
+.unati-item p {
+  font-size: var(--font-size-base);
+  color: var(--cinza-medio);
+  margin: 4px 0;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.centro-atividades,
+.unati-cursos {
+  margin-top: var(--spacing-sm);
+  padding-top: var(--spacing-sm);
+  border-top: 1px solid var(--cinza-claro);
+}
+
+.centro-atividades strong,
+.unati-cursos strong {
+  font-size: var(--font-size-base);
+  color: var(--verde-cerrado);
+  display: block;
+  margin-bottom: var(--spacing-xs);
+}
+
+@media (max-width: 768px) {
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .filter-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .filter-group select {
+    width: 100%;
+  }
+  
+  .atividade-header {
+    flex-direction: column;
+  }
+  
+  .atividade-badge {
+    align-self: flex-start;
+  }
+}
+

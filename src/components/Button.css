@@ -1,0 +1,78 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-md);
+  min-height: var(--button-height);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: var(--transition);
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: var(--shadow);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-primary {
+  background-color: var(--verde-cerrado);
+  color: var(--branco);
+}
+
+.btn-primary:hover {
+  background-color: var(--verde-cerrado-escuro);
+}
+
+.btn-secondary {
+  background-color: var(--cinza-claro);
+  color: var(--verde-cerrado);
+  border: 2px solid var(--verde-cerrado);
+}
+
+.btn-secondary:hover {
+  background-color: var(--verde-cerrado);
+  color: var(--branco);
+}
+
+.btn-danger {
+  background-color: var(--vermelho-suave);
+  color: var(--branco);
+}
+
+.btn-danger:hover {
+  background-color: var(--vermelho-escuro);
+}
+
+.btn-confirm {
+  background-color: var(--amarelo-ipe);
+  color: var(--preto);
+  font-weight: var(--font-weight-bold);
+}
+
+.btn-confirm:hover {
+  background-color: var(--amarelo-ipe-claro);
+}
+
+.btn-small {
+  padding: var(--spacing-sm);
+  min-height: 44px;
+  font-size: var(--font-size-sm);
+}
+
