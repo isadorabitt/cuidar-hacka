@@ -12,6 +12,7 @@ import Technology from './components/sections/Technology'
 import AppFeatures from './components/sections/AppFeatures'
 import Integration from './components/sections/Integration'
 import Impact from './components/sections/Impact'
+import AppDemo from './components/sections/AppDemo'
 
 function App() {
   return (
@@ -30,7 +31,7 @@ function App() {
               <a href="#integracao">Integração Goiás</a>
               <a href="#impacto">Impacto</a>
             </nav>
-            <button className="btn-demo">Ver Demo</button>
+            <a href="#demo" className="btn-demo">Ver Demo</a>
           </div>
         </div>
       </header>
@@ -50,6 +51,9 @@ function App() {
       {/* Technology */}
       <Technology />
 
+      {/* App Demo */}
+      <AppDemo />
+
       {/* Superapp Integrado */}
       <AppFeatures />
 
@@ -67,7 +71,7 @@ function App() {
             <p className="cta-text">
               Transformando a vida dos idosos goianos através da tecnologia
             </p>
-            <button className="btn-cta-large">Conhecer Mais Sobre o Projeto</button>
+            <a href="#produto" className="btn-cta-large">Conhecer Mais Sobre o Projeto</a>
           </div>
         </div>
       </section>

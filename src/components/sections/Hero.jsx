@@ -21,8 +21,8 @@ const Hero = () => {
               conectado aos programas do Governo de Goiás.
             </p>
             <div className="hero-buttons">
-              <button className="btn-primary-hero">Conhecer o Produto</button>
-              <button className="btn-secondary-hero">Ver Demonstração</button>
+              <a href="#produto" className="btn-primary-hero">Conhecer o Produto</a>
+              <a href="#demo" className="btn-secondary-hero">Ver Demonstração</a>
             </div>
             <div className="hero-stats">
               <div className="stat-item">
